@@ -88,9 +88,8 @@ h1 {
 .CR-roja { background-color: rgb(206,17,38); flex: 2; }
 
 /* BELICE */
-.BelRojaSup, .BelRojaInf { background-color: rgb(206, 17, 38); flex: 3; width: 100%; }
-.BelAzulSup, .BelAzulCentro, .BelAzulInf { background-color: rgb(0, 56, 168); flex: 2; width: 100%; }
-.BelAzulCentro { position: relative; }
+.BelRojaSup, .BelRojaInf { background-color: rgb(206, 17, 38); flex: 2; width: 100%; }
+.BelAzulCentro { background-color: rgb(0, 56, 168); flex: 4; width: 100%; position: relative;}
 .BelEscudo {
     width: 25%;
     height: 38%;
