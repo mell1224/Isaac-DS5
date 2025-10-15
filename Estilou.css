@@ -7,7 +7,7 @@ body {
 .contenedor-principal {
     background-color: #f5f5dc;
     width: 850px;
-    margin: 60px auto; 
+    margin: 60px auto;
     padding: 50px 40px;
     border: 3px solid #ccc;
     border-radius: 30px;
@@ -16,7 +16,7 @@ body {
 
 /* Título */
 h1 {
-    margin-bottom: 50px; 
+    margin-bottom: 50px;
     font-size: 32px;
 }
 
@@ -24,14 +24,15 @@ h1 {
 .fila1 {
     display: flex;
     justify-content: center;
-    margin-bottom: 60px; /* separación entre filas */
+    margin-bottom: 60px;
+    /* separación entre filas */
 }
 
 /* Fila inferior */
 .fila2 {
     display: flex;
     justify-content: center;
-    gap: 50px; 
+    gap: 50px;
 }
 
 /* Bandera toas */
@@ -52,10 +53,31 @@ h1 {
     height: 200px;
 }
 
-/* COLOMBIA */
-.Col1 { background-color: rgb(252, 209, 22); flex: 2; width: 100%; }
-.Col2 { background-color: rgb(0, 56, 168); flex: 1; width: 100%; }
-.Col3 { background-color: rgb(206, 17, 38); flex: 1; width: 100%; }
+/* COSTA RICA */
+.CR-azul,
+.CR-blanca,
+.CR-roja,
+.CR-blanca2,
+.CR-azul2 {
+    width: 100%;
+}
+
+.CR-azul,
+.CR-azul2 {
+    background-color: rgb(0, 56, 168);
+    flex: 1;
+}
+
+.CR-blanca,
+.CR-blanca2 {
+    background-color: white;
+    flex: 1;
+}
+
+.CR-roja {
+    background-color: rgb(206, 17, 38);
+    flex: 2;
+}
 
 /*  CHILE*/
 .F-azul {
@@ -66,30 +88,46 @@ h1 {
     left: 0;
     top: 0;
 }
+
 .F-estrella {
     width: 40%;
     height: 40%;
     background-color: white;
-    border-radius: 50%; 
+    border-radius: 50%;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
-.F-blanca { background-color: white; flex: 1; width: 100%; }
-.F-roja { background-color: rgb(206, 17, 38); flex: 1; width: 100%; }
 
-/* COSTA RICA */
-.CR-azul, .CR-blanca, .CR-roja, .CR-blanca2, .CR-azul2 {
+.F-blanca {
+    background-color: white;
+    flex: 1;
     width: 100%;
 }
-.CR-azul, .CR-azul2 { background-color: rgb(0,56,168); flex: 1; }
-.CR-blanca, .CR-blanca2 { background-color: white; flex: 1; }
-.CR-roja { background-color: rgb(206,17,38); flex: 2; }
+
+.F-roja {
+    background-color: rgb(206, 17, 38);
+    flex: 1;
+    width: 100%;
+}
+
 
 /* BELICE */
-.BelRojaSup, .BelRojaInf { background-color: rgb(206, 17, 38); flex: 2; width: 100%; }
-.BelAzulCentro { background-color: rgb(0, 56, 168); flex: 4; width: 100%; position: relative;}
+.BelRojaSup,
+.BelRojaInf {
+    background-color: rgb(206, 17, 38);
+    flex: 2;
+    width: 100%;
+}
+
+.BelAzulCentro {
+    background-color: rgb(0, 56, 168);
+    flex: 4;
+    width: 100%;
+    position: relative;
+}
+
 .BelEscudo {
     width: 25%;
     height: 38%;
@@ -101,3 +139,21 @@ h1 {
     transform: translate(-50%, -50%);
 }
 
+/* COLOMBIA */
+.Col1 {
+    background-color: rgb(252, 209, 22);
+    flex: 2;
+    width: 100%;
+}
+
+.Col2 {
+    background-color: rgb(0, 56, 168);
+    flex: 1;
+    width: 100%;
+}
+
+.Col3 {
+    background-color: rgb(206, 17, 38);
+    flex: 1;
+    width: 100%;
+}
