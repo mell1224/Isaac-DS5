@@ -1,0 +1,104 @@
+body {
+    background-color: beige;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+    background-color: #f5f5dc;
+    width: 850px;
+    margin: 60px auto; 
+    padding: 50px 40px;
+    border: 3px solid #ccc;
+    border-radius: 30px;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 50px; 
+    font-size: 32px;
+}
+
+/* Fila superior (1 bandera) */
+.fila1 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px; /* separación entre filas */
+}
+
+/* Fila inferior */
+.fila2 {
+    display: flex;
+    justify-content: center;
+    gap: 50px; 
+}
+
+/* Bandera toas */
+.bandera {
+    width: 220px;
+    height: 140px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Bandera grande (fila superior) */
+.grande {
+    width: 340px;
+    height: 200px;
+}
+
+/* COLOMBIA */
+.Col1 { background-color: rgb(252, 209, 22); flex: 2; width: 100%; }
+.Col2 { background-color: rgb(0, 56, 168); flex: 1; width: 100%; }
+.Col3 { background-color: rgb(206, 17, 38); flex: 1; width: 100%; }
+
+/*  CHILE*/
+.F-azul {
+    background-color: rgb(0, 56, 168);
+    width: 35%;
+    height: 50%;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.F-estrella {
+    width: 40%;
+    height: 40%;
+    background-color: white;
+    border-radius: 50%; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.F-blanca { background-color: white; flex: 1; width: 100%; }
+.F-roja { background-color: rgb(206, 17, 38); flex: 1; width: 100%; }
+
+/* COSTA RICA */
+.CR-azul, .CR-blanca, .CR-roja, .CR-blanca2, .CR-azul2 {
+    width: 100%;
+}
+.CR-azul, .CR-azul2 { background-color: rgb(0,56,168); flex: 1; }
+.CR-blanca, .CR-blanca2 { background-color: white; flex: 1; }
+.CR-roja { background-color: rgb(206,17,38); flex: 2; }
+
+/* BELICE */
+.BelRojaSup, .BelRojaInf { background-color: rgb(206, 17, 38); flex: 3; width: 100%; }
+.BelAzulSup, .BelAzulCentro, .BelAzulInf { background-color: rgb(0, 56, 168); flex: 2; width: 100%; }
+.BelAzulCentro { position: relative; }
+.BelEscudo {
+    width: 25%;
+    height: 38%;
+    background-color: white;
+    border-radius: 90%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
